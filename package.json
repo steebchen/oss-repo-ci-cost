@@ -14,7 +14,7 @@
   "dependencies": {
     "@meetploy/nextjs": "^1.3.0",
     "@meetploy/types": "^1.2.0",
-    "next": "16.1.5",
+    "next": "16.1.7",
     "octokit": "^5.0.5",
     "react": "19.2.3",
     "react-dom": "19.2.3"
